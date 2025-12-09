@@ -1,7 +1,3 @@
-#ai #azure #kubernetes #ml
-
-A complete end-to-end tutorial for training machine learning models in Azure ML Designer and deploying them to Arc-enabled Kubernetes clusters for edge inference.
-
 ## Overview
 
 This comprehensive tutorial guides you through training a machine learning model in Azure ML Designer, Arc-enabling your Kubernetes cluster, and deploying the model for inference at the edge. By the end, you'll have a complete ML pipeline running from cloud training to edge inference.
